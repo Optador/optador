@@ -48,25 +48,24 @@ Optador uses advanced algorithms to find the optimal cutting layout in seconds.
 
 ## 💰 Real-World Savings
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    KITCHEN CABINET PROJECT                      │
-├─────────────────────────────────────────────────────────────────┤
-│  Materials: 20 plywood sheets @ $60/each = $1,200 total        │
-│                                                                 │
-│  ┌─────────────────┬────────────────┬────────────────┐         │
-│  │                 │   Manual Plan  │   Optador      │         │
-│  ├─────────────────┼────────────────┼────────────────┤         │
-│  │  Utilization    │      75%       │      95%       │         │
-│  │  Sheets Used    │      22        │      18        │         │
-│  │  Material Cost  │    $1,320      │    $1,080      │         │
-│  │  Waste Value    │     $300       │      $60       │         │
-│  └─────────────────┴────────────────┴────────────────┘         │
-│                                                                 │
-│                    💵 SAVINGS: $240 per project                 │
-│                    📦 4 fewer sheets to buy                     │
-└─────────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+
+### 🏠 Kitchen Cabinet Project Example
+
+**Materials:** 20 plywood sheets @ $60/each = **$1,200 total**
+
+| Metric | Manual Plan | Optador | Improvement |
+|:------:|:-----------:|:-------:|:-----------:|
+| **Utilization** | 75% | 95% | +20% |
+| **Sheets Used** | 22 | 18 | -4 sheets |
+| **Material Cost** | $1,320 | $1,080 | **-$240** |
+| **Waste Value** | $300 | $60 | -$240 |
+
+<br/>
+
+> 💵 **SAVINGS: $240 per project** — 📦 **4 fewer sheets to buy**
+
+</div>
 
 ## 🚀 Key Features
 
